@@ -1,12 +1,12 @@
 ## Salom, men Sarvarbek 👋
 
-Computational Linguistics talabasi (Toshkent). Real foydalanuvchilar uchun veb-ilovalar va Telegram botlar quraman.
-AI vositalari (Claude Code) bilan ishlayman: reja → kod → test → deploy.
+Kompyuter lingvistikasi yo'nalishi 3-kurs talabasiman (Toshkent). Haqiqiy foydalanuvchilar uchun veb-ilovalar va Telegram botlar yarataman.
+Sun'iy intellekt vositalari (Claude Code) bilan ishlayman: reja → kod → test → ishga tushirish.
 
-**Stack:** Python · Django · FastAPI · JavaScript/TypeScript · React · Next.js · Node.js/Express · PostgreSQL · Prisma
+**Texnologiyalar:** Python · Django · FastAPI · JavaScript/TypeScript · React · Next.js · Node.js/Express · PostgreSQL · Prisma
 
 ### 🔨 Hozir
-- **Savdo markazi portali** — Mohirdev junior intensivi topshirig'i *(havola tez orada)*
+- **Savdo markazi portali** — ustida ishlayapman *(havola tez orada)*
 
 ### 📂 Loyihalar
 | Loyiha | Nima | Stack |
@@ -15,7 +15,7 @@ AI vositalari (Claude Code) bilan ishlayman: reja → kod → test → deploy.
 | [Turkiy Yozma Yodgorliklar](https://github.com/nuraddinov477/turkiy_yozma_yodgorliklar) · [demo](https://turkiy-korpus-api.onrender.com/app/) | VII–XI asr turkiy yodgorliklarining elektron korpusi | Django · React |
 | [HSKGo](https://github.com/nuraddinov477/hsk.1_6) | Xitoy tilini HSK imtihonigacha o'rgatuvchi ilova | Next.js · Supabase |
 | [Neurolib](https://github.com/nuraddinov477/Neurolib) | PDF o'quvchi va AI yordamchili onlayn kitob do'koni | React · Express · Gemini |
-| [Xitoy tili](https://github.com/nuraddinov477/Xitoy_tili) | HSK mavzulari va o'zbekcha tushuntiradigan AI ustoz | Next.js · Gemini |
+| [Xitoy tili](https://github.com/nuraddinov477/Xitoy_tili) | HSK mavzulari bo'yicha darslar va o'zbekcha tushuntiradigan AI ustoz | Next.js · Gemini |
 
 ### 📫 Aloqa
 Telegram: [@nuraddinov_477](https://t.me/nuraddinov_477) · LinkedIn: [nuraddinov477](https://www.linkedin.com/in/nuraddinov477)
