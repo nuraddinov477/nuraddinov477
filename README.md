@@ -1,6 +1,6 @@
 ## Salom, men Sarvarbek 👋
 
-Kompyuter lingvistikasi yo'nalishi 3-kurs talabasiman (Toshkent). Haqiqiy foydalanuvchilar uchun veb-ilovalar va Telegram botlar yarataman.
+Toshkent davlat sharqshunoslik universiteti, kompyuter lingvistikasi yo'nalishi 3-kurs talabasiman. Haqiqiy foydalanuvchilar uchun veb-ilovalar va Telegram botlar yarataman.
 Sun'iy intellekt vositalari (Claude Code) bilan ishlayman: reja → kod → test → ishga tushirish.
 
 **Texnologiyalar:** Python · Django · FastAPI · JavaScript/TypeScript · React · Next.js · Node.js/Express · PostgreSQL · Prisma
