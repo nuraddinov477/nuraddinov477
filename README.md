@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f2027,50:203a43,100:2c5364&text=Sarvarbek%20Nuraddinov&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Full-stack%20dasturchi%20%C2%B7%20NLP&descAlignY=58&descSize=18&animation=fadeIn" alt="Sarvarbek Nuraddinov — Full-stack dasturchi · NLP" width="100%">
+</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-stack+dasturchi;Python+%C2%B7+Django+%C2%B7+React+%C2%B7+Next.js;Kompyuter+lingvistikasi+%E2%86%92+NLP" alt="Full-stack dasturchi · Python · Django · React · Next.js · Kompyuter lingvistikasi → NLP">
+</p>
+
 ## Salom, men Sarvarbek 👋
 
 Toshkent davlat sharqshunoslik universiteti, kompyuter lingvistikasi yo'nalishi 3-kurs talabasiman. Haqiqiy foydalanuvchilar uchun veb-ilovalar va Telegram botlar yarataman.
